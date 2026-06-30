@@ -14,17 +14,18 @@ public class Main {
                 "Alambre"
         );
 
+        System.out.println(gato);
         gato.hacerSonido();
 
         //Ejercicio 2
         Rectangulo rectangulo = new Rectangulo("Rectangulo", 25, 35);
-        rectangulo.imprimirFigura();
+        System.out.println(rectangulo);
 
         Circulo circulo = new Circulo("Circulo", 15);
-        circulo.imprimirFigura();
+        System.out.println(circulo);
+        System.out.println("__________________________________________________________________________________");
 
         //Ejercicio 3
-
         Empleado empleado = new Empleado("Sonic", "the Hedgehog", "Desarrollador Java");
         System.out.println(empleado + "\n");
         EmpleadoRH empleadoRH = new EmpleadoRH("Miles \"Tails\"", "Prower", "Coordinadora de RH");
@@ -61,6 +62,5 @@ public class Main {
         System.out.println(cuentaAhorros);
 
         scanner.close();
-
     }
 }

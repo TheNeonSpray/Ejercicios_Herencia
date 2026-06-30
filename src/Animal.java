@@ -1,5 +1,7 @@
-public class Animal {
-    /* Attributes */
+// Se declara la clase como abstracta dado que representa un concepto general
+// que no debe instanciarse directamente, sino servir de base a animales concretos
+public abstract class Animal {
+    /* Atributos */
     protected String especie;
     protected String nombreCientifico;
     protected String nombreComun;
@@ -47,12 +49,15 @@ public class Animal {
         this.tipoDeAnimal = tipoDeAnimal;
     }
 
-    /* Methods */
-    public void hacerSonido() {
-        System.out.println("El animal cuyo nombre científico es " + nombreCientifico +
-                ", mejor conocido como " + nombreComun + ".");
-        System.out.println("Es de la especie " + especie +
-                " y normalmente es un animal de tipo " + tipoDeAnimal + ".");
-        System.out.println("Está emitiendo un sonido.");
+    /* Métodos */
+    // Se declara el método como abstracto para obligar a cada animal concreto
+    // a definir su propia forma de emitir un sonido
+    public abstract void hacerSonido();
+
+    // Se ofrece una representación legible del animal para el usuario final
+    @Override
+    public String toString() {
+        return nombreComun + " (" + nombreCientifico + ") — Especie: " + especie
+                + ", Tipo: " + tipoDeAnimal;
     }
 }

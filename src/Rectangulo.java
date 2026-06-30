@@ -1,3 +1,4 @@
+// Se hereda de Figura para representar una figura concreta con sus propias fórmulas
 public class Rectangulo extends Figura {
     private double largo;
     private double ancho;
@@ -24,20 +25,21 @@ public class Rectangulo extends Figura {
         this.ancho = ancho;
     }
 
+    // Se implementa el cálculo del área propio del rectángulo
     @Override
     public double calcularArea() {
         return largo * ancho;
     }
 
+    // Se implementa el cálculo del perímetro propio del rectángulo
     @Override
     public double calcularPerimetro() {
         return 2 * (largo + ancho);
     }
 
+    // Se ofrece una representación legible del rectángulo para el usuario final
     @Override
-    public void imprimirFigura() {
-        super.imprimirFigura();
-        System.out.println("El area del rectangulo es: " + calcularArea());
-        System.out.println("El perimetro del rectangulo es: " + calcularPerimetro());
+    public String toString() {
+        return super.toString();
     }
 }

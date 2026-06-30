@@ -1,5 +1,6 @@
+// Se hereda de Animal para representar un animal concreto que define su propio sonido
 public class Gato extends Animal {
-    /* Attributes */
+    /* Atributos */
     private String duenio;
     private String color;
     private String edad;
@@ -49,13 +50,21 @@ public class Gato extends Animal {
         this.nombre = nombre;
     }
 
-    /* Method */
+    /* Métodos */
+    // Se implementa el método abstracto heredado para definir el sonido propio del gato
     @Override
     public void hacerSonido() {
-        super.hacerSonido();
+        // Se describe primero al gato y luego se emite su maullido característico
         System.out.println(nombre + ", que es de color " + color +
                 " y tiene " + edad + " de edad, vive con su dueña " + duenio + ".");
         System.out.println("Está maullando: ¡Miau!");
         System.out.println("__________________________________________________________________________________");
+    }
+
+    // Se ofrece una representación legible del gato para el usuario final
+    @Override
+    public String toString() {
+        return nombre + " — " + super.toString() + ", Color: " + color
+                + ", Edad: " + edad + ", Dueña: " + duenio;
     }
 }
